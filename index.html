@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramanarao Kamma - Software Engineer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 30px rgba(0,0,0,0.3);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+            font-size: 0.95em;
+        }
+
+        .contact-info a {
+            color: #74b9ff;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .contact-info a:hover {
+            color: #0984e3;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        h3 {
+            color: #34495e;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .profile-summary {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            margin-bottom: 30px;
+        }
+
+        .profile-summary p {
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+
+        .education-box, .certification-box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .experience-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .experience-table th {
+            background: #667eea;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .experience-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .experience-table tr:hover {
+            background: #f5f5f5;
+        }
+
+        .responsibilities {
+            margin-top: 20px;
+        }
+
+        .responsibility-category {
+            margin-bottom: 25px;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .responsibility-category h3 {
+            margin-top: 0;
+            color: #667eea;
+        }
+
+        .responsibility-category ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .responsibility-category li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .skill-category {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-top: 3px solid #667eea;
+        }
+
+        .skill-category h4 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .skill-category p {
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .certifications ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .certifications li {
+            background: white;
+            padding: 12px 20px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border-left: 4px solid #667eea;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .certifications li:before {
+            content: "✓ ";
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            .experience-table {
+                font-size: 0.9em;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Ramanarao Kamma</h1>
+            <p style="font-size: 1.2em; margin-top: 10px;">Cellular Firmware Integration & Automation Lead</p>
+            <div class="contact-info">
+                <span>📧 <a href="mailto:ramanaraoeee@gmail.com">ramanaraoeee@gmail.com</a></span>
+                <span>📱 +1 858 226 6047</span>
+                <span>🔗 <a href="http://www.linkedin.com/in/rkamma" target="_blank">LinkedIn Profile</a></span>
+            </div>
+        </header>
+
+        <div class="content">
+            <section class="profile">
+                <h2>Profile Summary</h2>
+                <div class="profile-summary">
+                    <p>Software professional with <strong>18 years of experience</strong> in wireless cellular firmware integration, automation, and software configuration management.</p>
+                    <p>Skilled in automation, build system development, CI/CD optimization, testing, and release management, ensuring efficient software delivery and quality assurance.</p>
+                    <p>A results-driven and innovative professional with a passion for process automation, workflow optimization, and cross-functional collaboration.</p>
+                    <p>Known for problem-solving, technical leadership, and mentoring, driving efficiency, scalability, and successful project execution.</p>
+                </div>
+            </section>
+
+            <section class="education">
+                <h2>Education</h2>
+                <div class="education-box">
+                    <h3>Bachelor of Technology (B.Tech.) in Electrical and Electronics Engineering</h3>
+                    <p><strong>Jawaharlal Nehru Technological University</strong>, Hyderabad, India</p>
+                    <p>2002 – 2006</p>
+                </div>
+            </section>
+
+            <section class="certifications">
+                <h2>Certifications</h2>
+                <div class="certification-box">
+                    <ul>
+                        <li>Machine Learning (Supervised, Unsupervised, Reinforcement Learning)</li>
+                        <li>Deep Learning & Artificial Intelligence</li>
+                        <li>Advanced Algorithms</li>
+                        <li>Python Programming</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="experience">
+                <h2>Experience Summary</h2>
+                <table class="experience-table">
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Company</th>
+                            <th>Location</th>
+                            <th>Duration</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Cellular Firmware Integration & Automation Lead</strong><br>(SW Dev Eng – Firmware IC-5)</td>
+                            <td>Apple Inc</td>
+                            <td>San Diego, CA, USA</td>
+                            <td>6 years<br>(2019 – Present)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cellular Firmware Integration & Build Engineer</strong></td>
+                            <td>Intel Corp</td>
+                            <td>USA, France, Germany</td>
+                            <td>7 years<br>(2013 – 2019)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Build and Release Engineer</strong></td>
+                            <td>Juniper Networks</td>
+                            <td>India</td>
+                            <td>2+ years<br>(2011 – 2013)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Build Engineer</strong></td>
+                            <td>Nokia Siemens</td>
+                            <td>India, Finland</td>
+                            <td>2 years<br>(2008 – 2011)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="responsibilities">
+                <h2>Key Responsibilities & Achievements</h2>
+                
+                <div class="responsibility-category">
+                    <h3>1. Automation & Infrastructure Enhancement</h3>
+                    <ul>
+                        <li>Led firmware integration and automation for wireless communication systems, optimizing CI/CD pipelines to enhance efficiency and scalability.</li>
+                        <li>Designed and maintained Jenkins pipelines, significantly reducing build times while improving the reliability of automated testing frameworks.</li>
+                        <li>Configured and managed CI/CD pipelines for continuous build, unit testing, deployment, and release management, ensuring high software quality standards.</li>
+                        <li>Integrated multiple CI/CD tools, such as Jenkins, TeamCity, and CruiseControl, streamlining the development workflow.</li>
+                        <li>Automated firmware packaging, deployment, and post-build validation processes, ensuring seamless and error-free releases.</li>
+                    </ul>
+                </div>
+
+                <div class="responsibility-category">
+                    <h3>2. Build System Development & Optimization</h3>
+                    <ul>
+                        <li>Designed, developed, and maintained scalable build systems using CMake and GNU Make, ensuring efficient compilation and deployment of firmware and software components.</li>
+                        <li>Optimized build configurations to support multiple contexts within the same codebase, improving modularity and maintainability.</li>
+                        <li>Reduced build times and improved system performance by optimizing Makefiles and automating build steps for new projects.</li>
+                        <li>Developed scripts for build automation and dependency management, ensuring seamless software integration across different platforms.</li>
+                    </ul>
+                </div>
+
+                <div class="responsibility-category">
+                    <h3>3. Automated Testing & Validation</h3>
+                    <ul>
+                        <li>Developed robust hardware testing frameworks for validating wireless communication software, ensuring compliance with industry standards.</li>
+                        <li>Implemented real-time monitoring and failure detection mechanisms to proactively identify and resolve integration bottlenecks.</li>
+                        <li>Enhanced test automation strategies by integrating hardware-in-the-loop (HIL) testing, improving reliability and early issue detection.</li>
+                        <li>Built automated quality gates and regression testing frameworks, ensuring consistent software performance across multiple test environments.</li>
+                    </ul>
+                </div>
+
+                <div class="responsibility-category">
+                    <h3>4. Release & Configuration Management</h3>
+                    <ul>
+                        <li>Managed software release cycles, including planning, scheduling, and coordinating deliveries to customers and internal teams.</li>
+                        <li>Led the integration of version control systems such as Git, Gerrit, SVN, Perforce, and ClearCase, ensuring proper branch management, merges, and synchronization.</li>
+                        <li>Automated version control operations, including repository management, branch creation, tagging, and access control to streamline software configuration management (SCM).</li>
+                        <li>Established standardized workflows for software release processes, reducing manual intervention and improving consistency.</li>
+                    </ul>
+                </div>
+
+                <div class="responsibility-category">
+                    <h3>5. Process Automation & Custom Tool Development</h3>
+                    <ul>
+                        <li>Developed custom automation tools using Bash, Python, and Perl scripting, reducing manual efforts and improving workflow efficiency.</li>
+                        <li>Implemented automation solutions for build, deployment, and testing processes, minimizing human errors and enhancing productivity.</li>
+                        <li>Introduced infrastructure improvements by managing toolchain updates and optimizing development environments for higher performance.</li>
+                        <li>Evaluated and integrated new tools into existing workflows, ensuring compatibility and improving overall efficiency.</li>
+                    </ul>
+                </div>
+
+                <div class="responsibility-category">
+                    <h3>6. Debugging & Issue Resolution</h3>
+                    <ul>
+                        <li>Investigated and resolved software build failures, quality degradations, and integration issues across multiple subsystems.</li>
+                        <li>Led root-cause analysis efforts for build and test failures, ensuring timely fixes and continuous product stability.</li>
+                        <li>Coordinated with system architects and development teams to debug critical issues impacting software performance and reliability.</li>
+                        <li>Established monitoring mechanisms to detect and mitigate potential failures in early stages of software development.</li>
+                    </ul>
+                </div>
+
+                <div class="responsibility-category">
+                    <h3>7. Cross-Functional Collaboration & Stakeholder Coordination</h3>
+                    <ul>
+                        <li>Worked closely with cross-functional teams, including verification, system integration, and validation engineers, to ensure seamless software delivery.</li>
+                        <li>Led collaboration efforts with multiple stakeholders to design and update release and acceptance criteria at various project stages.</li>
+                        <li>Conducted regular meetings with component leads, engineering project managers (EPMs), and program managers (PMs) across multiple sites to resolve technical and operational issues.</li>
+                        <li>Acted as the point of contact for release deliveries to customers, ensuring smooth communication and timely issue resolution.</li>
+                    </ul>
+                </div>
+
+                <div class="responsibility-category">
+                    <h3>8. Infrastructure & Toolchain Management</h3>
+                    <ul>
+                        <li>Led infrastructure improvements by managing toolchain updates, ensuring compatibility with evolving software and hardware requirements.</li>
+                        <li>Maintained development environments on Linux (Red Hat, Ubuntu) and optimized them for embedded systems projects.</li>
+                        <li>Handled software configuration, installation, and licensing of tools such as ClearCase, ensuring seamless development operations.</li>
+                        <li>Monitored and administered repository backups, access controls, and disaster recovery plans, ensuring data integrity and security.</li>
+                    </ul>
+                </div>
+
+                <div class="responsibility-category">
+                    <h3>9. Mentorship, Training & Best Practices Implementation</h3>
+                    <ul>
+                        <li>Provided training and mentorship to junior engineers on version control tools, CI/CD best practices, automation frameworks, and software integration strategies.</li>
+                        <li>Conducted onboarding sessions for new team members, helping them understand project workflows and build system configurations.</li>
+                        <li>Organized workshops and knowledge-sharing sessions on build optimization, automated testing, and software release management.</li>
+                        <li>Developed internal documentation, best practices, and guidelines for build and integration processes, improving knowledge retention and team efficiency.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="skills">
+                <h2>Tools, Technologies & Software</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>🌐 Networking & Telecom</h4>
+                        <p>3GPP, LTE, 4G, 5G</p>
+                    </div>
+                    <div class="skill-category">
+                        <h4>💻 Programming</h4>
+                        <p>Python, Shell Scripting, Bash, Perl, TCL, XSLT</p>
+                    </div>
+                    <div class="skill-category">
+                        <h4>🔧 Version Control</h4>
+                        <p>Git, Subversion (SVN), Perforce, ClearCase, CVS</p>
+                    </div>
+                    <div class="skill-category">
+                        <h4>🏗️ Build & Automation</h4>
+                        <p>GNU Make, CMake, ANT, Clearmake, CMT++, CPD</p>
+                    </div>
+                    <div class="skill-category">
+                        <h4>🚀 CI/CD & Release</h4>
+                        <p>Jenkins, Hudson, CruiseControl, TeamCity, Electric Commander, Artifactory, Tcloud</p>
+                    </div>
+                    <div class="skill-category">
+                        <h4>🖥️ Operating Systems</h4>
+                        <p>Linux (RedHat, Ubuntu, FreeBSD), UNIX, Windows, MacOS, VAX/VMS</p>
+                    </div>
+                    <div class="skill-category">
+                        <h4>☁️ Database & Cloud</h4>
+                        <p>MySQL, Oracle, Amazon EC2, Simcloud</p>
+                    </div>
+                    <div class="skill-category">
+                        <h4>📊 Monitoring & Infrastructure</h4>
+                        <p>Puppet, JIRA, Opticm6, Radar</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 Ramanarao Kamma. All rights reserved.</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">Built with HTML & CSS | Hosted on GitHub Pages</p>
+        </footer>
+    </div>
+</body>
+</html>
+
